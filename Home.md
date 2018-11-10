@@ -1,1 +1,0 @@
-![фыв](https://drive.google.com/open?id=1uCI0Np40F7Z5HC7QhFCSNXPPBXC4oVYr)
