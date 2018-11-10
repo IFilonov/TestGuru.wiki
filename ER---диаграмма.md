@@ -1,1 +1,0 @@
-![ER - диаграмма](https://github.com/IFilonov/Test/blob/master/TestGuru.jpg)
